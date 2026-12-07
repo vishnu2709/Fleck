@@ -21,7 +21,7 @@ Fleck uses SLURM as the job scheduler. SLURM requires the job scripts to be in a
   #SBATCH --job-name=lammps 
 
   # specify run directory (by default this is current working directory, do not use this command unless 
-                           you want the job to run in a custom directory different from the one you are submitting the script from)
+  #                       you want the job to run in a custom directory different from the one you are submitting the script from)
   #SBATCH --chdir=/home/vishnura/lammps_test
 
   # specify the file to write stdout to 
@@ -38,8 +38,6 @@ Fleck uses SLURM as the job scheduler. SLURM requires the job scripts to be in a
 
   # specify num CPUs per task
   #SBATCH --cpus-per-task=1
-
-  # If this seems overwhelming, as a default, just use --ntasks and set --cpus-per-task=1
 
   # Specify which partition to submit your job to (wither cpu or gpu)
   #SBATCH -p cpu
