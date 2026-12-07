@@ -80,8 +80,8 @@ Partition
 
 There are two partitions on Fleck
 
-1. ``cpu`` : This is the partition for the CPU nodes. 
-3. ``gpu`` : This is the partition for the GPU nodes.
+1. ``cpu`` : This is the partition for the CPU nodes.
+2. ``gpu`` : This is the partition for the GPU nodes.
 
 
 Interactive Jobs
