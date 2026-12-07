@@ -17,5 +17,4 @@ Contents
    job_packing
    high_throughput
    alias
-   slurm_dictionary
    support
